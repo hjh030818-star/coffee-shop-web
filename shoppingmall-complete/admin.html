@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>관리자</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">Coffee Mall Admin</a>
+  <nav>
+    <a href="index.html">쇼핑몰</a>
+    <a href="cart.html">장바구니</a>
+  </nav>
+</header>
+<main>
+  <div class="page-title">
+    <p class="eyebrow">Admin</p>
+    <h1>상품 및 주문 관리</h1>
+  </div>
+  <section class="form-panel">
+    <h2>Firebase 저장</h2>
+    <p class="notice" id="firebase-status">Firebase 설정을 확인 중입니다.</p>
+    <button type="button" id="sync-firebase">현재 데이터를 Firebase에 저장</button>
+  </section>
+  <section>
+    <h2>상품 등록</h2>
+    <form id="product-form" class="form-panel">
+      <input type="hidden" id="editing-id">
+      <input type="text" id="name" placeholder="상품명" required>
+      <input type="number" id="price" placeholder="가격" min="1" required>
+      <input type="number" id="discountPrice" placeholder="할인가, 없으면 0" min="0">
+      <input type="text" id="category" placeholder="카테고리">
+      <input type="number" id="stock" placeholder="재고" min="0">
+      <input type="text" id="imageUrl" placeholder="이미지 URL">
+      <textarea id="description" placeholder="상품 설명"></textarea>
+      <select id="status">
+        <option value="판매중">판매중</option>
+        <option value="품절">품절</option>
+        <option value="숨김">숨김</option>
+      </select>
+      <button type="submit">상품 저장</button>
+    </form>
+  </section>
+  <section>
+    <h2>상품 목록</h2>
+    <div id="product-list"></div>
+  </section>
+  <section>
+    <h2>주문 목록</h2>
+    <div id="order-list"></div>
+  </section>
+</main>
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>

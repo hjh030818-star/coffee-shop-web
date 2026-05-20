@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>주문서 작성</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">Coffee Mall</a>
+  <nav>
+    <a href="index.html">상품</a>
+    <a href="cart.html">장바구니</a>
+  </nav>
+</header>
+<main>
+  <div class="page-title">
+    <p class="eyebrow">Checkout</p>
+    <h1>주문서 작성</h1>
+  </div>
+  <section class="checkout-layout">
+    <div id="checkout-items" class="summary-panel"></div>
+  <form id="checkout-form" class="form-panel">
+      <input type="text" id="name" placeholder="이름" required>
+      <input type="tel" id="phone" placeholder="연락처" required>
+      <input type="text" id="address" placeholder="주소" required>
+      <textarea id="memo" placeholder="배송 요청사항"></textarea>
+      <button type="submit">결제 전 주문 저장</button>
+  </form>
+  </section>
+</main>
+<script type="module" src="js/checkout.js"></script>
+</body>
+</html>
